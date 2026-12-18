@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ars-sys.github.io/apps-site/sitemap.xml

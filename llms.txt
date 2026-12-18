@@ -1,0 +1,11 @@
+# Apps by ARS, K.K.
+
+> Language learning and exam preparation apps for iPhone and Android, made in Japan.
+
+## FalaNova
+
+FalaNova is an iPhone and Android app for learning European Portuguese (the Portuguese of Portugal, not Brazil), CEFR A1 to C1. It has 17,171 words with IPA, 168 grammar points, 375 reading texts, AI conversation and feedback, on-device pronunciation scoring, RTP radio, a dictionary that finds conjugated forms (171,496 forms), and 250 mock exams in the CAPLE format (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE). Explanations in English, French, Chinese, Korean and Japanese. A1–A2 are free; B1–C1 need a subscription with a 7-day free trial.
+
+- Page: https://ars-sys.github.io/apps-site/falanova/
+- App Store: https://apps.apple.com/app/id6811736549
+- Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.falanova
