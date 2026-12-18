@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ars-sys.github.io/apps-site/sitemap.xml
+Sitemap: https://apps.ars-dev.co.jp/sitemap.xml

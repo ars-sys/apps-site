@@ -8,7 +8,7 @@
 
 FalaNova is an iPhone and Android app for learning European Portuguese (the Portuguese of Portugal, not Brazil), CEFR A1 to C1. It has 17,171 words with IPA, 168 grammar points, 375 reading texts, AI conversation and feedback, on-device pronunciation scoring, RTP radio, a dictionary that finds conjugated forms (171,496 forms), and 250 mock exams in the CAPLE format (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE). Explanations in English, French, Chinese, Korean and Japanese. A1–A2 are free; B1–C1 need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/falanova/
+- Page: https://apps.ars-dev.co.jp/falanova/
 - App Store: https://apps.apple.com/app/id6811736549
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.falanova
 
@@ -16,7 +16,7 @@ FalaNova is an iPhone and Android app for learning European Portuguese (the Port
 
 HangulNova is an iPhone and Android app for learning Korean, organized by TOPIK levels 1 to 6. It has all 9,472 TOPIK study words with romanization, 336 grammar points, 413 reading passages, 150 full TOPIK-format mock exams, an offline Korean dictionary, on-device pronunciation scoring, VOA Korean podcasts and an AI conversation tutor (Claude). Explanations are in English, French, Chinese (Simplified and Traditional) and Japanese. TOPIK 1–2 lessons and the first mock exam of each are free; TOPIK 3–6, all mock exams and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/hangulnova/
+- Page: https://apps.ars-dev.co.jp/hangulnova/
 - App Store: https://apps.apple.com/app/id6814700494
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.hangulnova
 
@@ -24,14 +24,14 @@ HangulNova is an iPhone and Android app for learning Korean, organized by TOPIK 
 
 SakuraNova is an iPhone app for learning Japanese, from hiragana and katakana to JLPT N1. It has all 2,136 Jōyō kanji with stroke order, 11,857 words with furigana and audio, 403 grammar points, 105 reading texts, 150 JLPT-style practice tests (30 per level), a dictionary, on-device pronunciation scoring, NHK radio news and an AI tutor (Claude). Explanations are in English, Chinese (Simplified and Traditional), French, Korean, Vietnamese and Indonesian. Kana, kanji, N5–N4 lessons and the dictionary are free; N3–N1, all practice tests and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/sakuranova/
+- Page: https://apps.ars-dev.co.jp/sakuranova/
 - App Store: https://apps.apple.com/app/id6823205048
 
 ### HablaNova — learn the Spanish of Spain, A1 to B2
 
 HablaNova is an iPhone and Android app for learning the Spanish of Spain (Castilian), organized by DELE levels A1 to B2. It has 15,010 words with IPA, 236 grammar points, 200 reading passages, a 10,163-word Spanish dictionary that finds conjugated forms, on-device pronunciation scoring, VOA Spanish news audio and an AI tutor (Claude); it does not include DELE mock exams. Explanations are in English, Chinese (Simplified and Traditional) and Japanese. All A1 lessons are free; A2–B2 and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/hablanova/
+- Page: https://apps.ars-dev.co.jp/hablanova/
 - App Store: https://apps.apple.com/app/id6787398518
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.hablanova
 
@@ -39,7 +39,7 @@ HablaNova is an iPhone and Android app for learning the Spanish of Spain (Castil
 
 ParleNova is an iPhone and Android app by ARS, K.K. for learning French, organised by Futsuken (Japan's French proficiency test) Grades 5 to 2. It has 9,191 words with IPA, 193 grammar points, 365 reading texts, 150 Futsuken-format mock exams (original questions, not past papers), a dictionary that finds 39,405 inflected forms, on-device pronunciation scoring, AI feedback and RFI radio; there are no DELF-format exams. Explanations are in English, Japanese and Chinese. Grades 5 and 4 are free; Grades 3 to 2 and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/parlenova/
+- Page: https://apps.ars-dev.co.jp/parlenova/
 - App Store: https://apps.apple.com/app/id6812201878
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.parlenova
 
@@ -47,7 +47,7 @@ ParleNova is an iPhone and Android app by ARS, K.K. for learning French, organis
 
 SprichNova is an iPhone and Android app by ARS, K.K. for learning German through all six CEFR levels, A1 to C2. It has 26,045 words with IPA and articles, 52,434 examples, 318 grammar points, 405 reading texts, 180 mock exams in the Goethe-Zertifikat format (original questions, not past papers), an offline dictionary that finds inflected forms, on-device pronunciation scoring, Deutsche Welle podcasts and AI conversation. Explanations in English, French, Chinese, Korean and Japanese. A1–A2 are free; B1–C2 and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/sprichnova/
+- Page: https://apps.ars-dev.co.jp/sprichnova/
 - App Store: https://apps.apple.com/app/id6815542230
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.sprichnova
 
@@ -55,35 +55,35 @@ SprichNova is an iPhone and Android app by ARS, K.K. for learning German through
 
 CiaoNova is an iPhone app by ARS, K.K. for learning Italian through all six CEFR levels, A1 to C2. It has 27,458 words with IPA and articles, 54,974 examples, 261 grammar points, 405 reading texts, 300 mock exams in the CILS format (original questions, not past papers), an offline dictionary that finds conjugated forms, on-device pronunciation scoring, SBS and Radio Vaticana podcasts and AI conversation. Explanations in English, French, Chinese, Korean and Japanese. A1–A2 are free; B1–C2 and AI conversation need a subscription with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/ciaonova/
+- Page: https://apps.ars-dev.co.jp/ciaonova/
 - App Store: https://apps.apple.com/app/id6819482435
 
 ### NihaoNova — 中国語を HSK の級ごとに学ぶ
 
 NihaoNova is an iPhone app by ARS, K.K. for learning Mandarin Chinese, built around the new HSK (HSK 3.0) levels 1–6, with explanations in Japanese, English or French. It has the 7,177 words of the new HSK lists with pinyin, examples and recorded audio, 300 mock exams in the new-HSK format (50 per level), 266 grammar points, 119 reading passages, on-device pronunciation and tone scoring, AI conversation for HSKK practice, and an offline dictionary searchable by characters, pinyin, Japanese or English. HSK1 and HSK2 lessons, recordings and mock exam 1 are free; HSK3–6, all mock exams and AI conversation need a monthly or yearly subscription (in Japan ¥600/month or ¥4,800/year) with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/nihaonova/
+- Page: https://apps.ars-dev.co.jp/nihaonova/
 - App Store: https://apps.apple.com/app/id6812968670
 
 ### SalamNova — アラビア語（フスハー）を A1 から C2 まで
 
 SalamNova is an iPhone app by ARS, K.K. for Japanese speakers learning Modern Standard Arabic (fusha, no dialects) from CEFR A1 to C2. It has 25,857 words with vowel marks, romanization, two example sentences each, roots, plurals and verb forms; 259 grammar points; 105 reading passages with Japanese explanations; an offline Arabic–Japanese dictionary searchable by root; AI conversation practice; and Arabic podcasts. A1 and A2 are free; B1–C2 and unlimited AI need a subscription (¥600/month or ¥4,800/year in Japan) with a 7-day free trial.
 
-- Page: https://ars-sys.github.io/apps-site/salamnova/
+- Page: https://apps.ars-dev.co.jp/salamnova/
 - App Store: https://apps.apple.com/jp/app/id6819609214
 
 ### GradeNova — 英検®3級〜1級の対策
 
 GradeNova is an iPhone app by ARS, K.K. for Japanese learners preparing for the Eiken (英検®, Jitsuyo Eigo Gino Kentei) English test, grades 3, pre-2, 2, pre-1 and 1 (not grades 4–5). It has about 20,000 words, 150 reading passages per grade, 1,000 recorded dialogues with questions, about 50,000 pre-recorded British English audio clips, on-device pronunciation scoring, AI English conversation for the second-stage interview, and an offline English–Japanese dictionary of about 60,000 words. Grade 3 is free including recordings; grades pre-2 to 1 and AI conversation need a subscription (¥600/month or ¥4,800/year) with a 7-day free trial. It is not affiliated with the Eiken Foundation of Japan.
 
-- Page: https://ars-sys.github.io/apps-site/gradenova/
+- Page: https://apps.ars-dev.co.jp/gradenova/
 - App Store: https://apps.apple.com/jp/app/id6784044576
 
 ### SpeakNova — AI 英会話と TOEIC® 対策
 
 SpeakNova is an iPhone app by ARS, K.K. for Japanese speakers learning English, focused on TOEIC® speaking and vocabulary. It offers AI English conversation with feedback on pronunciation and grammar, AI reading explanations, on-device pronunciation scoring, camera scanning to look up words, an offline English–Japanese dictionary of about 48,000 words, and 388 reading passages across four levels (beginner to native). Beginner lessons (around TOEIC 400–500) are free; intermediate to native levels and AI conversation need a subscription (¥480/month or ¥4,800/year in Japan) with a 7-day free trial. It is not affiliated with ETS.
 
-- Page: https://ars-sys.github.io/apps-site/speaknova/
+- Page: https://apps.ars-dev.co.jp/speaknova/
 - App Store: https://apps.apple.com/jp/app/id6783157397
 
 ## Japanese certification exams
@@ -92,7 +92,7 @@ SpeakNova is an iPhone app by ARS, K.K. for Japanese speakers learning English, 
 
 KikenNova は、日本の国家資格「危険物取扱者 乙種第4類（乙4）」の対策アプリ（iPhone・Android）。一問一答 427 問・テキスト 33 本・本番形式の模擬試験 15 回（平日は毎日 1 回追加）、全問解説、弱点の分析と合格予測、忘却曲線の復習。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/kikennova/
+- Page: https://apps.ars-dev.co.jp/kikennova/
 - App Store: https://apps.apple.com/jp/app/id6832457205
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.kikennova
 
@@ -100,7 +100,7 @@ KikenNova は、日本の国家資格「危険物取扱者 乙種第4類（乙4�
 
 HoikuNova は、日本の国家資格「保育士」の試験（筆記 9 科目）の対策アプリ（iPhone・Android）。一問一答 376 問・テキスト 52 本・本番形式の模擬試験 30 回（各 160 問）、全問解説、「2 つ選びなさい」の新形式に対応、科目ごとの合格予測と忘却曲線の復習。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/hoikunova/
+- Page: https://apps.ars-dev.co.jp/hoikunova/
 - App Store: https://apps.apple.com/jp/app/id6837941306
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.hoikunova
 
@@ -108,14 +108,14 @@ HoikuNova は、日本の国家資格「保育士」の試験（筆記 9 科目�
 
 BokiNova は、日本の「日商簿記検定 3 級」の対策アプリ（iPhone）。一問一答 501 問・テキスト 35 本・本番形式の模擬試験 15 回（60 分・100 点満点）、全問解説、ネット試験・統一試験と同じ仕訳の入力形式、弱点の分析と合格予測、忘却曲線の復習。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/bokinova/
+- Page: https://apps.ars-dev.co.jp/bokinova/
 - App Store: https://apps.apple.com/jp/app/id6832434922
 
 ### TakkenNova — 宅建 の一問一答・模擬試験
 
 TakkenNova は、日本の国家資格「宅地建物取引士（宅建）」の試験の対策アプリ（iPhone・Android）。一問一答 502 問・テキスト 50 本・本番形式（4 肢択一 50 問・120 分）の模擬試験 100 回、選択肢ごとの全問解説、弱点の分析と合格予測、忘却曲線の復習。法令は 2026 年 4 月 1 日時点。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/takkennova/
+- Page: https://apps.ars-dev.co.jp/takkennova/
 - App Store: https://apps.apple.com/jp/app/id6837705792
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.takkennova
 
@@ -123,14 +123,14 @@ TakkenNova は、日本の国家資格「宅地建物取引士（宅建）」の
 
 FPNova は、日本の国家検定「3 級ファイナンシャル・プランニング技能検定（FP3 級）」の対策アプリ（iPhone）。一問一答 377 問・テキスト 36 本・本番形式の模擬試験 5 回（学科 60 問 90 分・日本 FP 協会の実技 20 問 60 分）、全問解説、合格予測と忘却曲線の復習。法令・税制は 2026 年 4 月 1 日時点。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/fpnova/
+- Page: https://apps.ars-dev.co.jp/fpnova/
 - App Store: https://apps.apple.com/jp/app/id6837940873
 
 ### EiseiNova — 衛生管理者 の一問一答・模擬試験
 
 EiseiNova は、日本の国家資格「第一種・第二種衛生管理者」の免許試験の対策アプリ（iPhone・Android）で、1 本で両方に対応。一問一答 402 問・テキスト 28 本・本番形式の模擬試験 10 回（第一種 44 問・第二種 30 問を各 5 回、3 時間）、全問解説、範囲ごと 4 割・合計 6 割の基準での合格予測、忘却曲線の復習。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/eiseinova/
+- Page: https://apps.ars-dev.co.jp/eiseinova/
 - App Store: https://apps.apple.com/jp/app/id6838115805
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.eiseinova
 
@@ -138,7 +138,7 @@ EiseiNova は、日本の国家資格「第一種・第二種衛生管理者」�
 
 ChoriNova は、日本の国家資格「調理師」の試験の対策アプリ（iPhone・Android）。6 科目の一問一答 423 問・テキスト 30 本・本番形式（4 択 60 問・120 分）の模擬試験 10 回、全問解説、弱点の分析と合格予測、忘却曲線の復習。法令・基準は 2026 年 11 月 1 日時点。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/chorinova/
+- Page: https://apps.ars-dev.co.jp/chorinova/
 - App Store: https://apps.apple.com/jp/app/id6837860052
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.chorinova
 
@@ -146,14 +146,14 @@ ChoriNova は、日本の国家資格「調理師」の試験の対策アプリ�
 
 TohanNova は、日本の「登録販売者試験」（一般用医薬品の販売に従事するための都道府県の試験）の対策アプリ（iPhone）。5 項目の一問一答 536 問・テキスト 42 本・本番形式の模擬試験 10 回（各 120 問）、全問解説、項目ごとの合格予測と忘却曲線の復習。厚生労働省の手引き（令和 8 年 4 月）と 2026 年 5 月 1 日時点の法令にもとづく。買い切り 980 円、広告なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/tohannova/
+- Page: https://apps.ars-dev.co.jp/tohannova/
 - App Store: https://apps.apple.com/jp/app/id6838157339
 
 ### ITPassNova — ITパスポート の一問一答・過去問・模擬試験
 
 ITPassNova は、日本の国家試験「ITパスポート試験」の対策アプリ（iPhone・Android）。2027 年度からの新しい試験のシラバス案に沿った一問一答 610 問・テキスト 26 本・本番形式の模擬試験 50 回（計 5,000 問）に、IPA の公開問題 29 回分 2,566 問を出典付きで収録（全 8,176 問）。買い切り 480 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/itpassnova/
+- Page: https://apps.ars-dev.co.jp/itpassnova/
 - App Store: https://apps.apple.com/jp/app/id6840997010
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.itpassnova
 
@@ -161,7 +161,7 @@ ITPassNova は、日本の国家試験「ITパスポート試験」の対策ア�
 
 KihonNova は、日本の国家試験「基本情報技術者試験」の対策アプリ（iPhone・Android）。科目 A と科目 B（擬似言語・情報セキュリティ）を、本番形式の模擬試験 100 回（計 8,000 問）・一問一答 556 問・テキスト 34 本で学べ、擬似言語は等幅で表示。問題はすべて書き下ろしで過去問ではない。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/kihonnova/
+- Page: https://apps.ars-dev.co.jp/kihonnova/
 - App Store: https://apps.apple.com/jp/app/id6841005038
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.kihonnova
 
@@ -169,7 +169,7 @@ KihonNova は、日本の国家試験「基本情報技術者試験」の対策�
 
 SecuNova は、日本の国家試験「情報セキュリティマネジメント試験」の対策アプリ（iPhone・Android）。科目 A 48 問と科目 B（事例）12 問・120 分の本番形式の模擬試験 100 回（計 6,000 問）・一問一答 176 問・テキスト 22 本、IPA のシラバス案 Ver.0.1 にもとづく書き下ろし（過去問ではない）。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/secunova/
+- Page: https://apps.ars-dev.co.jp/secunova/
 - App Store: https://apps.apple.com/jp/app/id6841410208
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.secunova
 
@@ -177,7 +177,7 @@ SecuNova は、日本の国家試験「情報セキュリティマネジメン�
 
 DataNova は、IPA が 2027 年度から実施予定の日本の国家試験「データマネジメント試験（仮称）」の対策アプリ（iPhone・Android）。シラバス案 Ver.0.1 とサンプル問題にもとづく書き下ろしで、科目 A 48 問＋科目 B（事例）12 問・120 分の模擬試験 100 回（計 6,000 問）・一問一答 196 問・テキスト 23 本。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/datanova/
+- Page: https://apps.ars-dev.co.jp/datanova/
 - App Store: https://apps.apple.com/jp/app/id6841285319
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.datanova
 
@@ -185,7 +185,7 @@ DataNova は、IPA が 2027 年度から実施予定の日本の国家試験「�
 
 ProDigiNova は、IPA が 2027 年度から実施予定の日本の国家試験「プロフェッショナルデジタルスキル試験（仮称）」の対策アプリ（iPhone・Android）。マネジメント（PD-M）・データ／AI（PD-D）・システム（PD-S）の 3 区分に対応し、区分ごとに本番形式の模擬試験 50 回（計 8,250 問）、一問一答 157 問・テキスト 51 本。シラバス案にもとづく書き下ろしで、買い切り 1,480 円、広告なし、通信なし。
 
-- Page: https://ars-sys.github.io/apps-site/prodiginova/
+- Page: https://apps.ars-dev.co.jp/prodiginova/
 - App Store: https://apps.apple.com/jp/app/id6842190185
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.prodiginova
 
@@ -193,7 +193,7 @@ ProDigiNova は、IPA が 2027 年度から実施予定の日本の国家試験�
 
 KaigoNova は、日本の国家試験「介護福祉士国家試験（筆記）」の対策アプリ（iPhone・Android）。11 の科目群を一問一答 580 問・テキスト 53 本・本番と同じ A・B・C パート 125 問の模擬試験 100 回（計 12,500 問）で学べ、パートごとにも解ける。問題は書き下ろしで過去問ではない。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/kaigonova/
+- Page: https://apps.ars-dev.co.jp/kaigonova/
 - App Store: https://apps.apple.com/jp/app/id6845338376
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.kaigonova
 
@@ -201,7 +201,7 @@ KaigoNova は、日本の国家試験「介護福祉士国家試験（筆記）�
 
 KanriNova は、日本の国家試験「管理業務主任者試験」の対策アプリ（iPhone・Android）。7 分野を一問一答 433 問・テキスト 43 本・本番形式（4 肢択一 50 問・120 分）の模擬試験 100 回（計 5,000 問）で学べ、2026 年 4 月施行の改正区分所有法と令和 7 年改正の標準管理規約に対応。問題は書き下ろしで過去問ではない。買い切り 980 円、広告なし、通信なし。
 
-- Page: https://ars-sys.github.io/apps-site/kanrinova/
+- Page: https://apps.ars-dev.co.jp/kanrinova/
 - App Store: https://apps.apple.com/jp/app/id6845341618
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.kanrinova
 
@@ -209,7 +209,7 @@ KanriNova は、日本の国家試験「管理業務主任者試験」の対策�
 
 GyoseiNova は、日本の国家試験「行政書士試験」の対策アプリ（iPhone・Android）。法令等と基礎知識を、一問一答 434 問・テキスト 41 本・本番形式（択一 54・多肢選択 3・記述 3 の 60 問、180 分・300 点満点）の模擬試験 100 回（計 6,000 問）で学べ、記述は採点の要素で自己採点。問題は書き下ろしで過去問ではない。買い切り 1,480 円、広告なし、通信なし。
 
-- Page: https://ars-sys.github.io/apps-site/gyoseinova/
+- Page: https://apps.ars-dev.co.jp/gyoseinova/
 - App Store: https://apps.apple.com/jp/app/id6845371107
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.gyoseinova
 
@@ -217,7 +217,7 @@ GyoseiNova は、日本の国家試験「行政書士試験」の対策アプリ
 
 QCNova は、日本の「品質管理検定（QC 検定）3 級」の対策アプリ（iPhone・Android）。CBT と同じ 4 択の模擬試験 30 回（各 50 問・90 分、計 1,500 問）・一問一答 441 問・テキスト 18 本、計算問題は全問に途中式、弱点の分析と合格予測、忘却曲線の復習。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/qcnova/
+- Page: https://apps.ars-dev.co.jp/qcnova/
 - App Store: https://apps.apple.com/jp/app/id6845594325
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.qcnova
 
@@ -225,7 +225,7 @@ QCNova は、日本の「品質管理検定（QC 検定）3 級」の対策ア�
 
 ZenruiNova は、日本の国家資格「危険物取扱者」の甲種・乙種（第1・2・3・5・6類）・丙種の対策アプリ（iPhone・Android。乙4 は姉妹アプリの KikenNova）。本番形式の模擬試験 100 回・一問一答 724 問・テキスト 65 本、全問解説、科目免除（性質・消火 10 問）の練習、弱点の分析と合格予測。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/zenruinova/
+- Page: https://apps.ars-dev.co.jp/zenruinova/
 - App Store: https://apps.apple.com/jp/app/id6845442279
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.zenruinova
 
@@ -233,7 +233,7 @@ ZenruiNova は、日本の国家資格「危険物取扱者」の甲種・乙種
 
 ChintaiNova は、日本の国家資格「賃貸不動産経営管理士」の試験対策アプリ（iPhone・Android）。本番形式（4 肢択一 50 問・120 分）の模擬試験 100 回（計 5,000 問）・一問一答 359 問・テキスト 38 本、全問に選択肢ごとの正誤と根拠の解説、弱点の分析と合格予測。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/chintainova/
+- Page: https://apps.ars-dev.co.jp/chintainova/
 - App Store: https://apps.apple.com/jp/app/id6842483929
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.chintainova
 
@@ -241,14 +241,14 @@ ChintaiNova は、日本の国家資格「賃貸不動産経営管理士」の�
 
 SetsuguNova は、日本の「サービス接遇検定（サービス接遇実務検定試験）」2 級・3 級の対策アプリ（iPhone）。本番と同じ形の模擬試験 100 回（2 級 50・3 級 50、5 肢択一＋記述）・一問一答 252 問・テキスト 23 本、「理論」「実技」それぞれ 60% の基準で採点、記述は模範解答で自己採点、弱点の分析と合格予測。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/setsugunova/
+- Page: https://apps.ars-dev.co.jp/setsugunova/
 - App Store: https://apps.apple.com/jp/app/id6846590105
 
 ### HishoNova — 秘書検定 2級・3級 の一問一答・模擬試験
 
 HishoNova は、日本の「秘書検定（秘書技能検定試験）」2 級・3 級の対策アプリ（iPhone・Android）。本番と同じ 5 肢択一 31 問＋記述 4 問の模擬試験 50 回（2 級 30・3 級 20）・一問一答 251 問・テキスト 30 本、「理論」「実技」それぞれ 60% の基準で採点、記述は模範解答で自己採点、弱点の分析と合格予測。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/hishonova/
+- Page: https://apps.ars-dev.co.jp/hishonova/
 - App Store: https://apps.apple.com/jp/app/id6846437220
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.hishonova
 
@@ -256,5 +256,5 @@ HishoNova は、日本の「秘書検定（秘書技能検定試験）」2 級�
 
 UnkanNova は、日本の国家資格「運行管理者試験（貨物）」の対策アプリ（iPhone）。本番と同じ 30 問・90 分の模擬試験 100 回（計 3,000 問）・一問一答 419 問・テキスト 25 本、「すべて選びなさい」や改善基準告示の計算問題、全問に選択肢ごとの解説、弱点の分析と合格予測。買い切り 980 円、広告なし、通信なし、アカウント不要。
 
-- Page: https://ars-sys.github.io/apps-site/unkannova/
+- Page: https://apps.ars-dev.co.jp/unkannova/
 - App Store: https://apps.apple.com/jp/app/id6845364604
