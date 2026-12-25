@@ -11,6 +11,10 @@ FalaNova is an iPhone and Android app for learning European Portuguese (the Port
 - Page: https://apps.ars-dev.co.jp/falanova/
 - App Store: https://apps.apple.com/app/id6811736549
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.falanova
+- CIPLE exam guide (free): https://apps.ars-dev.co.jp/falanova/ciple/
+- CIPLE practice test (free): https://apps.ars-dev.co.jp/falanova/ciple-practice-test/
+- A1 grammar (free): https://apps.ars-dev.co.jp/falanova/grammar-a1/
+- A2 grammar (free): https://apps.ars-dev.co.jp/falanova/grammar-a2/
 
 ### HangulNova — learn Korean from TOPIK 1 to 6
 
