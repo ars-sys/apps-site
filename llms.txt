@@ -99,6 +99,7 @@ KikenNova は、日本の国家資格「危険物取扱者 乙種第4類（乙4�
 - Page: https://apps.ars-dev.co.jp/kikennova/
 - App Store: https://apps.apple.com/jp/app/id6832457205
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.kikennova
+- 試験案内と無料問題: https://apps.ars-dev.co.jp/kikennova/shiken/
 
 ### HoikuNova — 保育士試験 の一問一答・模擬試験
 
@@ -107,6 +108,7 @@ HoikuNova は、日本の国家資格「保育士」の試験（筆記 9 科目�
 - Page: https://apps.ars-dev.co.jp/hoikunova/
 - App Store: https://apps.apple.com/jp/app/id6837941306
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.hoikunova
+- 試験案内と無料問題: https://apps.ars-dev.co.jp/hoikunova/shiken/
 
 ### BokiNova — 日商簿記3級 の一問一答・模擬試験
 
@@ -137,6 +139,7 @@ EiseiNova は、日本の国家資格「第一種・第二種衛生管理者」�
 - Page: https://apps.ars-dev.co.jp/eiseinova/
 - App Store: https://apps.apple.com/jp/app/id6838115805
 - Google Play: https://play.google.com/store/apps/details?id=jp.co.arsdev.eiseinova
+- 試験案内と無料問題: https://apps.ars-dev.co.jp/eiseinova/shiken/
 
 ### ChoriNova — 調理師試験 の一問一答・模擬試験
 
